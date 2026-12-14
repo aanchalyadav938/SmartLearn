@@ -1,0 +1,32 @@
+export const defaultAnnouncements = [
+  {
+    id: 'ANN001',
+    courseId: 'CRS002',
+    courseTitle: 'Web Development Bootcamp',
+    teacherId: 'TCH1001',
+    teacherName: 'Anand',
+    title: 'Office hours this Friday',
+    message: 'Join the live doubt-clearing session on Friday at 5 PM. Bring your landing page drafts.',
+    createdAt: '2026-02-26T11:00:00',
+  },
+  {
+    id: 'ANN002',
+    courseId: 'CRS001',
+    courseTitle: 'Python Programming Fundamentals',
+    teacherId: 'TCH1001',
+    teacherName: 'Anand',
+    title: 'Quiz next week',
+    message: 'Python Basics Assessment will open next week. Revise functions and collections.',
+    createdAt: '2026-02-24T09:00:00',
+  },
+  {
+    id: 'ANN003',
+    courseId: 'CRS003',
+    courseTitle: 'Database Management Systems',
+    teacherId: 'TCH1001',
+    teacherName: 'Anand',
+    title: 'SQL lab submission',
+    message: 'Please submit your SELECT query lab notebook by Sunday evening.',
+    createdAt: '2026-02-21T15:30:00',
+  },
+]

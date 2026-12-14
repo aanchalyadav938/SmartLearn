@@ -1,0 +1,875 @@
+EDUNEXUS
+
+Learning Management System
+
+Final Year B.Tech Project | 12-Week Development Blueprint
+
+Connecting Minds. Empowering Learning.
+
+⸻
+
+1. Project Overview
+
+EduNexus is a web-based Learning Management System (LMS) designed to provide a centralized platform for students, teachers and administrators.
+
+The platform will allow teachers to create and manage courses, students to access educational content and track their learning progress, and administrators to manage the overall platform.
+
+Intelligent learning features will be introduced during the final feature development phase, after the traditional LMS is fully functional.
+
+Project Constraints
+
+* Development duration: 3 months (12 weeks)
+* Team size: One developer
+* Developer experience: Beginner with basic programming knowledge
+* Development scope: Frontend, backend, database and AI/ML
+* Recommended working hours: 4 hours per day, 6 days per week
+* Estimated development hours: 288 hours
+* Payment integration: Not required
+* Development methodology: Incremental, phase-wise development
+* AI integration: Final feature development phase only
+
+⸻
+
+2. Project Name Suggestions
+
+Name	Concept
+EduNexus	Connecting students, teachers and education
+Learnora	Modern learning experience
+Scholara	Digital academic platform
+EduVerse	Complete education ecosystem
+Learnovia	Learning beyond boundaries
+LearnBridge	Connecting teachers and students
+EduSphere	All-in-one learning environment
+Mentora	Learning through mentorship
+EduHive	Collaborative learning community
+LearnNest	A space for learning and growth
+EduOrbit	Connected education ecosystem
+Skillora	Learning and skill development
+Learnify	Simple and accessible learning
+SkillSphere	Complete skill-building platform
+LearnElevate	Improving learning outcomes
+
+Recommended project name: EduNexus
+
+Academic title: EduNexus – An Intelligent Learning Management System
+
+The project name can be finalized before development begins.
+
+⸻
+
+3. Project Objectives
+
+* Provide a centralized online learning platform.
+* Allow teachers to create and manage educational courses.
+* Allow students to enroll in courses and access learning materials.
+* Provide automated quiz evaluation.
+* Track student learning progress and performance.
+* Provide administrators with platform management capabilities.
+* Introduce personalized and intelligent learning features.
+* Develop a secure, maintainable and user-friendly application.
+
+⸻
+
+4. User Roles and Functional Requirements
+
+Student Portal
+
+* Student registration and login
+* Student profile management
+* Student dashboard
+* Browse available courses
+* Search and filter courses
+* Free course enrollment
+* Watch video lessons
+* Access PDFs and study materials
+* Attempt quizzes
+* View quiz scores
+* Track course progress
+* Rate and review courses
+* Download completion certificates
+* Participate in discussions
+* Receive notifications
+* Access personalized recommendations
+* Access AI Tutor
+* Identify weak learning topics
+
+Teacher Portal
+
+* Teacher registration and login
+* Teacher profile management
+* Teacher dashboard
+* Create, edit and delete courses
+* Publish and unpublish courses
+* Create course lessons
+* Upload videos, PDFs and notes
+* Create multiple-choice quizzes
+* Configure quiz questions and correct answers
+* View enrolled students
+* Monitor student performance
+* Respond to student questions
+* Publish course announcements
+* Generate quizzes using AI
+* Review and approve AI-generated questions
+
+Admin Portal
+
+* Secure administrator login
+* Admin dashboard
+* View and manage students
+* View and manage teachers
+* Approve or deactivate teacher accounts
+* Manage courses and categories
+* Monitor platform activity
+* Manage inappropriate content and reviews
+* View basic platform statistics
+
+Administrator accounts must not be available through public registration.
+
+⸻
+
+5. Technology Stack
+
+Frontend
+
+Technology	Purpose
+HTML	Webpage structure
+CSS	Webpage styling
+JavaScript	Frontend programming
+React.js	User interface development
+Vite	React project setup
+Tailwind CSS	Responsive styling
+React Router	Page navigation
+Axios	Backend API communication
+Recharts	Dashboard charts
+
+Backend
+
+Technology	Purpose
+Python	Backend programming
+FastAPI	REST API development
+Pydantic	Data validation
+SQLAlchemy	Database operations
+Alembic	Database migrations
+JWT	User authentication
+Argon2 or bcrypt	Password hashing
+Uvicorn	Application server
+
+Database and Storage
+
+Technology	Purpose
+PostgreSQL	Relational database
+pgAdmin	Database management
+Cloudinary	Video, image and document storage
+
+AI and Machine Learning
+
+Technology	Purpose
+LLM API	AI Tutor and Quiz Generator
+Pandas	Student performance analysis
+NumPy	Numerical operations, if required
+Scikit-learn	Content-based recommendations
+RAG	Course-specific AI Tutor
+
+AI-related dependencies should only be introduced when Phase 5 begins.
+
+Development and Deployment
+
+Technology	Purpose
+VS Code	Code editor
+Git	Version control
+GitHub	Source code repository
+Swagger	API documentation and testing
+Postman	API testing
+Pytest	Backend testing
+Vercel	Frontend deployment
+Render	Backend deployment
+Managed PostgreSQL	Production database
+
+Technologies Deferred
+
+The following technologies are not required for the initial project:
+
+* Redis
+* Celery
+* Docker
+* Kubernetes
+* Microservices
+* External OAuth login
+* Payment gateways
+* Custom AI model training
+* Advanced video processing
+
+These may be considered after the project is complete.
+
+⸻
+
+6. System Architecture
+
+Architecture type: Modular Monolithic Architecture
+
+The application will have one frontend, one backend and one relational database. Backend functionality will be divided into independent modules within the same application.
+
+Student / Teacher / Admin
+            |
+            v
+     React.js Frontend
+            |
+         REST APIs
+            |
+            v
+      FastAPI Backend
+            |
+    ---------------------
+    |         |         |
+    Auth      LMS       Admin
+    Module    Modules   Module
+              |
+         AI/ML Module
+         (Phase 5)
+              |
+    ----------------------
+    |         |          |
+PostgreSQL Cloudinary  LLM API
+
+Architecture Guidelines
+
+* Use one authentication system for all user roles.
+* Enforce role permissions in the backend.
+* Store structured application data in PostgreSQL.
+* Store videos and large files in cloud storage.
+* Store file URLs, storage identifiers and metadata in PostgreSQL.
+* Restrict access to course materials based on enrollment and ownership.
+* Keep AI modules separate from core LMS business logic.
+* Do not introduce microservices during the initial development.
+
+⸻
+
+7. Development Roadmap
+
+The project is divided into six phases.
+
+Phase	Development Scope	Timeline
+Phase 1	Learning, planning and project setup	Week 1–2
+Phase 2	Authentication and user portals	Week 3
+Phase 3	Core LMS development	Week 4–6
+Phase 4	Advanced LMS features	Week 7–8
+Phase 5	AI/ML integration	Week 9–10
+Phase 6	Testing, deployment and documentation	Week 11–12
+
+Every phase must have defined deliverables, testing and completion criteria.
+
+The developer should not move to the next phase until the current phase’s essential requirements are completed.
+
+⸻
+
+PHASE 1
+
+Learning, Planning and Project Foundation
+
+Duration: Day 1–14
+
+Objective: Establish the required programming knowledge and create a working frontend, backend and database foundation.
+
+Day-wise Development Plan
+
+Days	Learning and Development Tasks
+Day 1–2	Install software, configure Git and GitHub, revise Python variables, conditions and loops
+Day 3–4	Python functions, collections, OOP, exception handling and modules
+Day 5–6	SQL, PostgreSQL, CRUD operations, primary keys and foreign keys
+Day 7	FastAPI fundamentals, HTTP methods and REST APIs
+Day 8	SQLAlchemy, Pydantic and PostgreSQL connectivity
+Day 9	HTML, CSS and JavaScript fundamentals
+Day 10	React components, JSX, props and state
+Day 11	React Hooks, routing and forms
+Day 12	Axios, API integration and CORS
+Day 13	Database ER diagram, architecture and project folder structure
+Day 14	Integrate frontend, backend and database; test the complete setup
+
+Required Practical Exercises
+
+* Create a basic Python application.
+* Perform database CRUD operations.
+* Create a simple FastAPI endpoint.
+* Create a basic React page.
+* Connect React with FastAPI.
+* Retrieve database records through an API.
+* Display backend data on the frontend.
+
+Phase 1 Completion Checklist
+
+* Required software installed
+* GitHub repository created
+* Python virtual environment configured
+* React frontend running
+* FastAPI backend running
+* PostgreSQL connected
+* Frontend-backend communication working
+* At least one CRUD API working
+* Initial ER diagram prepared
+* Project folder structure finalized
+* README created
+
+No AI features should be developed in this phase.
+
+⸻
+
+PHASE 2
+
+Authentication and User Management
+
+Duration: Day 15–21
+
+Objective: Create secure authentication and dedicated portals for students, teachers and administrators.
+
+Day-wise Development Plan
+
+Days	Development Tasks
+Day 15–16	Create users table, registration APIs and password hashing
+Day 17	Implement login and JWT authentication
+Day 18	Implement role-based access control
+Day 19	Build login and registration pages
+Day 20	Build student, teacher and admin dashboard layouts
+Day 21	Integrate authentication, test permissions and fix bugs
+
+Functional Requirements
+
+* Student registration
+* Teacher registration
+* User login and logout
+* Secure password storage
+* JWT authentication
+* Role-based authorization
+* Protected frontend routes
+* Student dashboard
+* Teacher dashboard
+* Basic admin dashboard
+* User account activation and deactivation
+
+Password reset can be implemented later if time permits.
+
+Phase 2 Completion Checklist
+
+* Students can register and log in
+* Teachers can register and log in after required approval
+* Administrators can log in
+* Passwords are securely hashed
+* Protected APIs require authentication
+* Users are redirected to the correct dashboards
+* Unauthorized users cannot access restricted APIs
+* Administrator can manage user accounts
+* Authentication tests completed
+
+⸻
+
+PHASE 3
+
+Core LMS Development
+
+Duration: Day 22–42
+
+Objective: Develop a fully functional traditional learning management system.
+
+This phase represents the Minimum Viable Product (MVP).
+
+Week 4: Course Management
+
+Days	Development Tasks
+Day 22–23	Create course and category database models and APIs
+Day 24–25	Build teacher course creation and management pages
+Day 26–27	Build student course listing and enrollment functionality
+Day 28	Test course management and enrollment
+
+Week 5: Course Content
+
+Days	Development Tasks
+Day 29–30	Create lesson and resource models and APIs
+Day 31–32	Integrate Cloudinary and secure file uploads
+Day 33–34	Build teacher lesson management and student lesson viewing
+Day 35	Test video playback, PDF access and permissions
+
+Week 6: Quiz and Progress Tracking
+
+Days	Development Tasks
+Day 36–37	Create quiz, question, topic and option models
+Day 38–39	Implement quiz submission and automatic scoring
+Day 40	Build teacher and student quiz interfaces
+Day 41	Implement lesson completion and progress tracking
+Day 42	Test the complete LMS workflow
+
+Functional Requirements
+
+* Course creation and management
+* Course publishing
+* Course categories and difficulty levels
+* Student enrollment
+* Lesson creation
+* Video and PDF uploads
+* Written lesson descriptions
+* Video playback
+* Multiple-choice quizzes
+* Automatic quiz scoring
+* Quiz attempt history
+* Lesson completion tracking
+* Course progress percentage
+
+Important Business Rules
+
+* Only authorized teachers can manage their courses.
+* Only enrolled students can access restricted course content.
+* Quiz answers must be evaluated by the backend.
+* Correct answers must not be exposed before submission.
+* Students cannot enroll in the same course twice.
+* Quiz questions should have topic labels for future weak-topic analysis.
+* Course progress must be calculated using completed required lessons.
+
+Phase 3 Completion Checklist
+
+* Teachers can publish courses
+* Students can browse and enroll in courses
+* Teachers can upload educational materials
+* Students can watch lessons
+* Teachers can create quizzes
+* Students can attempt quizzes
+* Quiz scores are calculated correctly
+* Learning progress is displayed
+* Course permissions are enforced
+* Complete student-teacher workflow tested
+
+By the end of Phase 3, EduNexus must be independently functional without AI.
+
+⸻
+
+PHASE 4
+
+Advanced LMS Features
+
+Duration: Day 43–56
+
+Objective: Improve course discovery, student engagement and performance monitoring.
+
+Week 7
+
+Days	Development Tasks
+Day 43–44	Course search and filtering
+Day 45–46	Student performance dashboard
+Day 47–48	Course ratings and reviews
+Day 49	Testing and pending tasks
+
+Week 8
+
+Days	Development Tasks
+Day 50–51	Course completion certificates
+Day 52–53	Lesson discussion and doubt section
+Day 54–55	Basic in-app notifications
+Day 56	Integration testing and traditional LMS feature freeze
+
+Functional Requirements
+
+Course Search and Filtering
+
+* Search by course name
+* Search by teacher name
+* Filter by category
+* Filter by difficulty level
+
+Student Performance Dashboard
+
+* Total enrolled courses
+* Completed courses
+* Completed lessons
+* Quiz scores
+* Overall progress
+* Estimated learning hours, if reliable tracking is implemented
+
+Ratings and Reviews
+
+* Rate enrolled courses
+* Submit written feedback
+* Display average course rating
+
+Certificates
+
+* Generate downloadable PDF certificates.
+* Include student name, course name, completion date and certificate ID.
+* Issue certificates only when defined course completion requirements are satisfied.
+
+Discussion Section
+
+* Students can ask questions under lessons.
+* Teachers can respond to questions.
+* Administrators can moderate inappropriate content.
+
+Notifications
+
+* New lesson notifications
+* New quiz notifications
+* Course announcement notifications
+
+Phase 4 Completion Checklist
+
+* Course search and filtering working
+* Student performance dashboard working
+* Ratings and reviews working
+* Certificates downloadable
+* Discussion section working
+* Basic notifications working
+* Traditional LMS tested
+
+If development falls behind schedule, prioritize search, performance dashboards and certificates. Discussions and notifications may be deferred.
+
+⸻
+
+PHASE 5
+
+AI and Machine Learning Integration
+
+Duration: Day 57–70
+
+Objective: Introduce intelligent learning capabilities into the existing LMS.
+
+AI development must not begin before the essential traditional LMS features are completed.
+
+Week 9
+
+Days	Development Tasks
+Day 57–58	Understand LLM APIs and configure the AI module
+Day 59–60	Implement AI Quiz Generator
+Day 61–62	Implement weak-topic detection
+Day 63	Test generated quizzes and topic analysis
+
+Week 10
+
+Days	Development Tasks
+Day 64–65	Implement personalized course recommendations
+Day 66–68	Implement course-specific AI Tutor
+Day 69	Integrate AI features into dashboards
+Day 70	Test AI features and freeze development
+
+AI Feature 1: AI Quiz Generator
+
+* Teacher enters lesson content or uploads supported notes.
+* LLM generates multiple-choice questions.
+* Questions can have easy, medium or hard difficulty.
+* Teacher reviews and approves questions.
+* Approved questions are saved in the database.
+
+Technology: Python, LLM API and document processing.
+
+AI Feature 2: Weak Topic Detection
+
+* Analyse individual quiz answers.
+* Identify topics where students repeatedly make mistakes.
+* Display strong and weak topics.
+* Recommend relevant lessons for improvement.
+* Require sufficient quiz attempts before making meaningful conclusions.
+
+Technology: Python, Pandas and rule-based analysis.
+
+AI Feature 3: Personalized Course Recommendations
+
+* Collect student interests.
+* Analyse completed courses.
+* Consider quiz performance.
+* Recommend relevant courses.
+* Suggest what the student should study next.
+
+Technology: Python, Pandas and Scikit-learn content-based filtering.
+
+Begin with rule-based recommendations before introducing machine learning.
+
+AI Feature 4: AI Tutor
+
+* Student asks a question related to course content.
+* Backend retrieves relevant course materials.
+* LLM generates a grounded response.
+* Student receives an explanation with relevant lesson references.
+* The tutor acknowledges when the course material does not contain sufficient information.
+
+Technology: LLM API, document processing and basic RAG.
+
+AI Development Guidelines
+
+* Do not train an LLM from scratch.
+* Keep AI API keys on the backend.
+* Do not expose secrets in frontend code.
+* Validate AI-generated responses.
+* Require teacher approval for generated quizzes.
+* Avoid sending unnecessary personal student information to external AI services.
+* Apply basic usage limits.
+* Clearly distinguish rule-based analytics from machine learning.
+* Do not allow AI integration failures to break traditional LMS features.
+
+Phase 5 Completion Checklist
+
+* AI Quiz Generator working
+* Teacher approval workflow working
+* Weak-topic detection working
+* Course recommendations working
+* AI Tutor working, if time permits
+* AI API errors handled
+* Traditional LMS functionality unaffected
+* AI features tested
+
+AI Quiz Generator and weak-topic detection are the highest-priority intelligent features.
+
+⸻
+
+PHASE 6
+
+Testing, Deployment and Final Submission
+
+Duration: Day 71–84
+
+Objective: Prepare the application for final-year project submission and demonstration.
+
+Week 11
+
+Days	Development Tasks
+Day 71–72	Backend API testing
+Day 73–74	Frontend and integration testing
+Day 75	Security and permission testing
+Day 76–77	Bug fixing and deployment
+
+Week 12
+
+Days	Development Tasks
+Day 78–79	Prepare project documentation and diagrams
+Day 80–81	Prepare academic project report
+Day 82	Prepare project presentation
+Day 83	Prepare demonstration and viva questions
+Day 84	Final verification and submission
+
+Testing Requirements
+
+* Registration and authentication
+* User role permissions
+* Course creation and enrollment
+* File uploads and access
+* Quiz evaluation
+* Progress calculation
+* Certificate eligibility
+* AI feature accuracy and error handling
+* Responsive design
+* Production deployment
+
+Final Submission Deliverables
+
+* Working deployed application
+* Complete GitHub repository
+* README and installation instructions
+* Database ER diagram
+* System architecture diagram
+* Use case diagram
+* Data flow diagram
+* API documentation
+* Testing report
+* Academic project report
+* Project presentation
+* Demonstration accounts
+* Sample courses and quizzes
+* Viva preparation notes
+
+No new major features should be introduced during this phase.
+
+⸻
+
+8. Proposed Database Structure
+
+Table	Purpose	Phase
+users	User accounts and roles	2
+categories	Course categories	3
+courses	Course information	3
+lessons	Course lessons	3
+lesson_resources	Videos, PDFs and notes	3
+enrollments	Student-course relationships	3
+lesson_progress	Lesson completion records	3
+topics	Learning topics	3
+quizzes	Quiz information	3
+quiz_questions	Individual questions	3
+quiz_options	Multiple-choice options	3
+quiz_attempts	Student quiz attempts	3
+quiz_answers	Individual submitted answers	3
+reviews	Ratings and reviews	4
+certificates	Course completion certificates	4
+discussions	Student questions	4
+discussion_replies	Teacher responses	4
+notifications	User notifications	4
+student_interests	Learning preferences	5
+ai_chat_history	AI Tutor conversation records, if required	5
+
+The exact columns, relationships, constraints and indexes must be designed during the relevant development phase.
+
+Do not create all database tables at the beginning.
+
+⸻
+
+9. Recommended Project Folder Structure
+
+edunexus/
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   │   ├── student/
+│   │   │   ├── teacher/
+│   │   │   └── admin/
+│   │   ├── layouts/
+│   │   ├── services/
+│   │   ├── hooks/
+│   │   └── utils/
+│   └── package.json
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── core/
+│   │   ├── database/
+│   │   ├── models/
+│   │   ├── schemas/
+│   │   ├── routers/
+│   │   ├── services/
+│   │   ├── ai/
+│   │   └── utils/
+│   ├── tests/
+│   ├── alembic/
+│   ├── requirements.txt
+│   └── .env.example
+│
+├── docs/
+│   ├── architecture.md
+│   ├── requirements.md
+│   ├── api-documentation.md
+│   └── progress.md
+│
+├── .gitignore
+└── README.md
+
+Create folders and files incrementally as required.
+
+⸻
+
+10. Daily Development Routine
+
+Activity	Duration
+Learning required concepts	45 minutes
+Feature implementation	2 hours
+Testing and debugging	45 minutes
+Documentation and Git commits	30 minutes
+Total	4 hours
+
+The seventh day of each week should primarily be used for revision, pending tasks, testing or rest.
+
+⸻
+
+11. Feature Priority
+
+P0 – Mandatory Features
+
+* Authentication
+* Role-based access control
+* Student, teacher and admin portals
+* Course management
+* Enrollment
+* Lesson management
+* Video and PDF access
+* Quiz creation and scoring
+* Progress tracking
+* Basic security and testing
+
+P1 – Important Features
+
+* Course search and filtering
+* Student performance dashboard
+* Completion certificates
+* AI Quiz Generator
+* Weak-topic detection
+
+P2 – Additional Features
+
+* Course ratings and reviews
+* Discussion section
+* In-app notifications
+* Personalized recommendations
+* AI Tutor
+* Password reset
+* Advanced learning analytics
+
+Complete P0 features before P1 features. Complete P1 features before spending significant time on P2 features.
+
+⸻
+
+12. Development Rules
+
+1. Develop one phase at a time.
+2. Develop one module at a time.
+3. Learn the required concept before implementing it.
+4. Do not generate the entire project in a single step.
+5. Understand the code before using it.
+6. Test every API before frontend integration.
+7. Maintain a consistent folder structure.
+8. Use environment variables for sensitive configuration.
+9. Never commit passwords, API keys or secrets.
+10. Maintain database migrations.
+11. Commit working features to GitHub.
+12. Document important technical decisions.
+13. Do not introduce unnecessary technologies.
+14. Do not change the technology stack without discussing the reason.
+15. Do not start AI integration before completing the core LMS.
+16. Do not mark a task complete without testing it.
+17. Prioritize working functionality over advanced UI animations.
+18. Maintain enough time for academic documentation and viva preparation.
+
+⸻
+
+13. Project Progress Tracking
+
+Maintain a file named docs/progress.md throughout development.
+
+Record the following information after every working session:
+
+* Current phase
+* Current week and day
+* Completed tasks
+* Pending tasks
+* Files created or modified
+* APIs implemented
+* Database changes
+* Tests performed
+* Errors encountered
+* Important technical decisions
+* Next development task
+* Latest Git commit, if available
+
+This file will help resume development in a new ChatGPT conversation without losing project context.
+
+⸻
+
+14. Final Milestones
+
+Deadline	Expected Outcome
+Day 14	Working project foundation
+Day 21	Authentication and user portals
+Day 42	Fully functional basic LMS
+Day 56	Advanced traditional LMS
+Day 70	Intelligent learning features
+Day 77	Tested and deployed application
+Day 84	Final academic submission
+
+⸻
+
+15. Project Success Criteria
+
+The project will be considered successful when:
+
+* Students can securely enroll in and complete courses.
+* Teachers can create and manage educational content.
+* Administrators can manage users and courses.
+* Quizzes are automatically evaluated.
+* Learning progress is accurately tracked.
+* Selected intelligent learning features are functional.
+* The application is tested and deployed.
+* The developer can explain the architecture, database, APIs and code during the viva.
+
+The primary goal is to build a complete, working and understandable application rather than an unnecessarily complex system.
+
+The three-month schedule is a target, not a guarantee. Optional features may be deferred depending on learning speed, development progress, hosting limitations and AI API availability.
